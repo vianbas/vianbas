@@ -1,6 +1,6 @@
 # Viko Andri Bastian Manurung
 
-Fullstack and DevSecOps engineer in Jakarta. I build payment and operations
+Software engineer in Jakarta. I build payment and operations
 systems at Bank Mandiri, and I review security labs for OWASP VulnerableApp.
 
 [![Website](https://img.shields.io/badge/Website-vikoabastian.com-0A66C2?style=flat-square&logo=googlechrome&logoColor=white)](https://vikoabastian.com)
