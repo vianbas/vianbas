@@ -1,4 +1,4 @@
-# Viko Andri Bastian Manurung
+# Viko Manurung
 
 Software engineer in Jakarta. I build payment and operations
 systems at Bank Mandiri, and I review security labs for OWASP VulnerableApp.
